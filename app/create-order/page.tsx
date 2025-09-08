@@ -1369,7 +1369,7 @@ export default function CreateOrder() {
         )}
 
         {/* Services Table */}
-        <div className="overflow-x-auto">
+        <div>
           <table className="min-w-full">
             <thead>
               <tr className="text-left text-[#8e8e8e] text-sm">
@@ -1608,11 +1608,11 @@ export default function CreateOrder() {
               ))}
             </tbody>
             {/* Промокод и действующие акции */}
-            <tr className="border-t border-gray-200">
+            {/* <tr className="border-t border-gray-200">
               <td colSpan={2} className="py-3 px-4 text-sm font-medium">
                 Итого:
               </td>
-              <td colSpan={2} className="py-3 px-4 text-sm text-gray-500">
+               <td colSpan={2} className="py-3 px-4 text-sm text-gray-500">
                 <div className="relative" ref={promocodeDropdownRef}>
                   <div
                     className="flex items-center justify-between border border-gray-300 rounded px-2 py-1 cursor-pointer bg-white"
@@ -1699,7 +1699,7 @@ export default function CreateOrder() {
                 </div>
               </td>
               <td colSpan={6}></td>
-            </tr>
+            </tr> */}
 
             {/* Действующие акции */}
             <tr>
@@ -1749,10 +1749,10 @@ export default function CreateOrder() {
             </tr>
             <tfoot>
               <tr className="border-t border-gray-200">
-                <td colSpan={2} className="py-3 px-4 text-sm font-medium">
+                <td colSpan={1} className="py-3 px-4 text-sm font-medium">
                   Итого:
                 </td>
-                <td colSpan={2} className="py-3 px-4 text-sm text-gray-500">
+                <td colSpan={4} className="py-3 px-4 text-sm text-gray-500">
                   <div className="relative" ref={promocodeDropdownRef}>
                     <div
                       className="flex items-center justify-between border border-gray-300 rounded px-2 py-1 cursor-pointer bg-white"
@@ -1778,7 +1778,7 @@ export default function CreateOrder() {
                     </div>
 
                     {showPromocodeDropdown && (
-                      <div className="absolute z-50 mt-1 w-full bg-white border border-gray-300 rounded-lg shadow-lg max-h-60 overflow-y-auto">
+                      <div className="absolute z-50 mt-1 w-full bg-white border border-gray-300 rounded-lg shadow-lg max-h-100 overflow-y-auto">
                         {getActivePromocodes()
                           .filter((promocode) => {
                             // Фильтруем промокоды по целевой аудитории

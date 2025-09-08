@@ -789,7 +789,7 @@ export default function SurveyPage() {
                     onClick={() => handleSort("usageCount")}
                     className="flex items-center gap-2 hover:text-[#2055a4] transition-colors mx-auto"
                   >
-                    И��пользований
+                    Использований
                     {getSortIcon("usageCount")}
                   </button>
                 </th>
